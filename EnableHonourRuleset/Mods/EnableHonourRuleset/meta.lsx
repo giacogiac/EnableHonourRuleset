@@ -48,7 +48,7 @@
                     <attribute id="PublishHandle" type="uint64" value="5246229"/>
                     <attribute id="StartupLevelName" type="FixedString" value=""/>
                     <attribute id="UUID" type="FixedString" value="e039ec06-6730-7e3b-fbaa-d9bccb904cb5"/>
-                    <attribute id="Version64" type="int64" value="36028797018963974"/>
+                    <attribute id="Version64" type="int64" value="36028799166447616"/>
                     <children>
                         <node id="PublishVersion">
                             <attribute id="Version64" type="int64" value="144255927718583632"/>
